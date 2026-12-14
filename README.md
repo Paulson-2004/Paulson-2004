@@ -1,114 +1,72 @@
 # Hi, I'm Paulson J 👋
 
-### Aspiring Java Full Stack Developer | Software Developer
+**Software Developer | Java & Full Stack Development | B.E. CSE 2026**
 
-I'm a Computer Science Engineering graduate passionate about building practical web applications, developing backend systems, and solving real-world problems through software.
+I build dependable web applications, REST APIs, and database-driven systems. I'm currently strengthening my Java backend development skills while building full-stack applications with TypeScript and JavaScript.
 
-- 🎓 B.E. Computer Science Engineering — Mount Zion College of Engineering and Technology
-- 💻 Interested in Java development, full-stack engineering, and software development
-- 🚀 Experienced in building web applications through academic and internship projects
-- 🌱 Currently strengthening my backend development, database, and software engineering skills
-- 📍 Tamil Nadu, India
-- 🌐 **Portfolio:** [View My Portfolio](https://github.com/Paulson-2004/portfolio)
-- 💼 **GitHub:** [@Paulson-2004](https://github.com/Paulson-2004)
+Based in Dharapuram, Tamil Nadu, India.
 
----
+[Portfolio](https://paulsonj.me/) · [LinkedIn](https://www.linkedin.com/in/paulson-j-at2004/) · [Resume](https://paulsonj.me/docs/Paulson_J_Resume.pdf) · [Email](mailto:jpaulson2004@gmail.com)
 
-## 🛠️ Tech Stack
+## Technical toolkit
 
-**Programming Languages**
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, TypeScript, JavaScript, Python, SQL |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
+| Backend | Node.js, NestJS, Express.js, Flask, REST APIs |
+| Databases | PostgreSQL, MySQL, MongoDB, Prisma |
+| Mobile | Flutter |
+| Tools & deployment | Git, GitHub, Docker, Cloudflare Workers, Render |
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## Selected projects
 
-**Frontend Development**
+### [ChapterWhen](https://www.chapterwhen.app/)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+A serialized web-novel platform designed for readers and authors, featuring a rich-text editor, customizable reading experience, role-based access control, document imports, and server-enforced spoiler protection.
 
-**Backend Development**
+`TypeScript` · `Next.js` · `NestJS` · `PostgreSQL` · `Prisma`
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+### FinGrow — Personal Finance & Habit Tracker
 
-**Databases**
+A full-stack application for managing transactions, savings goals, daily habits, and personal cash flow.
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+`React` · `Node.js` · `Express.js` · `PostgreSQL` · `Vitest`
 
-**Tools & Fundamentals**
+### [PrivLock AI — Secure PII Redaction System](https://github.com/Paulson-2004/Secure_PII_Redaction_System)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+A privacy-focused application that detects and redacts personally identifiable information using OCR, pattern matching, and named entity recognition.
 
-Object-Oriented Programming (OOP) · Data Structures and Algorithms (DSA) · DBMS · REST API Design
+`Python` · `Flask` · `Flutter` · `Tesseract` · `spaCy`
 
----
+### ReWear — Clothing Exchange Marketplace
 
-## 🚀 Featured Projects
+A clothing exchange platform with item listings, swap requests, messaging, and wardrobe management.
 
-### ♻️ [ReWear — Clothing Exchange Marketplace](https://github.com/Paulson-2004/clothing-exchange-marketplace)
+`React` · `Node.js` · `Express.js` · `MongoDB` · `Cloudinary`
 
-A web application focused on clothing reuse and exchange, encouraging sustainable fashion through a digital marketplace.
+Explore more of my work on my [portfolio](https://paulsonj.me/).
 
-**Tech:** See repository for the implementation stack.
+## Currently focused on
 
-### 💰 [FinGrow — Financial Habit Tracker](https://github.com/Paulson-2004/financial-habit-tracker)
+- Strengthening Java, object-oriented programming, and data structures.
+- Developing Java backend expertise and learning Spring Boot.
+- Building secure, maintainable, and well-tested applications.
+- Preparing for entry-level software engineering opportunities.
 
-A financial habit-tracking application designed to help users manage financial activities and build better money-management habits.
+## Education & certifications
 
-**Tech:** See repository for the implementation stack.
+**B.E. in Computer Science and Engineering (2022–2026)**
 
-### 🔐 [PrivLock AI — Secure PII Redaction System](https://github.com/Paulson-2004/Secure_PII_Redaction_System)
+- GitHub Foundations
+- Getting Started with Full Stack Java Development — Simplilearn
 
-A privacy-focused project exploring the detection and redaction of personally identifiable information (PII).
+## Open to opportunities
 
-**Focus:** Data privacy, sensitive-information handling, and secure application design.
+Seeking full-time, entry-level opportunities in Java backend development, Java full-stack development, and software engineering.
 
-### 🌱 [EcoTrack — Carbon Footprint Web App](https://github.com/Paulson-2004/EcoTrack-carbon_footprint_web_app)
+**Preferred locations:** Chennai, Bengaluru, Coimbatore, Tiruchirappalli, or remote.
 
-A web application focused on carbon-footprint awareness and environmental sustainability.
+**Availability:** Immediately available.
 
-### 🎓 [College Fees Checker](https://github.com/Paulson-2004/college-fees-checker)
-
-A project designed to help users access college-fee-related information.
-
----
-
-## 💼 Internship Experience
-
-- **Unified Mentor** — Full Stack Web Development Intern
-- **Capri Nexus** — App Developer Intern
-- **ZedIndex** — Web Development Intern
-- **Imbed Software** — Website Development Intern
-
-These experiences helped me work on application development, web technologies, and practical software projects.
-
----
-
-## 📚 Currently Learning
-
-- Strengthening Java and object-oriented programming
-- Improving data structures and algorithms for technical interviews
-- Building maintainable backend applications and REST APIs
-- Writing better tests and improving application reliability
-- Exploring CI/CD and cloud deployment workflows
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in entry-level software developer, Java full-stack developer, and related opportunities.
-
-- 💼 [LinkedIn](https://www.linkedin.com/)
-- 💻 [GitHub](https://github.com/Paulson-2004)
-
-Feel free to explore my repositories and connect with me!
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/paulson-j-at2004/) or explore my work at [paulsonj.me](https://paulsonj.me/).
